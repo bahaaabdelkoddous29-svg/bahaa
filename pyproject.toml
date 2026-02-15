@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amr-vet"
+version = "0.1.0"
+description = "Plateforme de diagnostic moléculaire vétérinaire pour la détection de gènes AMR"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "AMR Vet Team" }]
+
+[project.scripts]
+amr-vet = "amr_vet.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "-q"
